@@ -12,6 +12,8 @@ This is **heuristic** self-healing - similarity scoring over live DOM
 attributes/text, not an LLM. No API key, no network calls beyond the page
 under test, deterministic and fast.
 
+![Self-healing report: summary stats and a healed username_field locator with before/after screenshots](docs/report-preview.jpg)
+
 ## How the healing actually works
 
 Every test locator is a `SmartLocator`: a primary CSS selector plus a
