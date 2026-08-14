@@ -2,9 +2,9 @@
   "run": {
     "project": "hybrid-selfheal-python",
     "baseUrl": "https://the-internet.herokuapp.com",
-    "startedAt": "2026-08-14T11:28:02.792219+00:00",
-    "finishedAt": "2026-08-14T11:28:47.030999+00:00",
-    "durationSeconds": 44.24
+    "startedAt": "2026-08-14T11:54:35.564337+00:00",
+    "finishedAt": "2026-08-14T11:55:25.167412+00:00",
+    "durationSeconds": 49.6
   },
   "tests": [
     {
@@ -19,9 +19,9 @@
           "healedSelector": "button:has-text(\"Start\")",
           "confidence": 0.4,
           "candidatesConsidered": 1,
-          "screenshotBefore": "screenshots/test_dynamic_element_appears_after_loading__start_button__1786706890133__before.png",
-          "screenshotAfter": "screenshots/test_dynamic_element_appears_after_loading__start_button__1786706890133__after.png",
-          "timestamp": "2026-08-14T11:28:10.374333+00:00"
+          "screenshotBefore": "screenshots/test_dynamic_element_appears_after_loading__start_button__1786708488971__before.png",
+          "screenshotAfter": "screenshots/test_dynamic_element_appears_after_loading__start_button__1786708488971__after.png",
+          "timestamp": "2026-08-14T11:54:49.225009+00:00"
         },
         {
           "locatorName": "finish_message",
@@ -31,9 +31,9 @@
           "healedSelector": "h4:has-text(\"Hello World!\")",
           "confidence": 0.4,
           "candidatesConsidered": 2,
-          "screenshotBefore": "screenshots/test_dynamic_element_appears_after_loading__finish_message__1786706892009__before.png",
-          "screenshotAfter": "screenshots/test_dynamic_element_appears_after_loading__finish_message__1786706892009__after.png",
-          "timestamp": "2026-08-14T11:28:12.138187+00:00"
+          "screenshotBefore": "screenshots/test_dynamic_element_appears_after_loading__finish_message__1786708490766__before.png",
+          "screenshotAfter": "screenshots/test_dynamic_element_appears_after_loading__finish_message__1786708490766__after.png",
+          "timestamp": "2026-08-14T11:54:50.892671+00:00"
         }
       ]
     },
@@ -49,9 +49,9 @@
           "healedSelector": "#username",
           "confidence": 0.5,
           "candidatesConsidered": 2,
-          "screenshotBefore": "screenshots/test_login_with_valid_credentials_heals_stale_locators__username_field__1786706904467__before.png",
-          "screenshotAfter": "screenshots/test_login_with_valid_credentials_heals_stale_locators__username_field__1786706904467__after.png",
-          "timestamp": "2026-08-14T11:28:24.607025+00:00"
+          "screenshotBefore": "screenshots/test_login_with_valid_credentials_heals_stale_locators__username_field__1786708500869__before.png",
+          "screenshotAfter": "screenshots/test_login_with_valid_credentials_heals_stale_locators__username_field__1786708500869__after.png",
+          "timestamp": "2026-08-14T11:55:01.007087+00:00"
         },
         {
           "locatorName": "password_field",
@@ -61,9 +61,9 @@
           "healedSelector": "#password",
           "confidence": 0.5,
           "candidatesConsidered": 2,
-          "screenshotBefore": "screenshots/test_login_with_valid_credentials_heals_stale_locators__password_field__1786706906180__before.png",
-          "screenshotAfter": "screenshots/test_login_with_valid_credentials_heals_stale_locators__password_field__1786706906180__after.png",
-          "timestamp": "2026-08-14T11:28:26.291100+00:00"
+          "screenshotBefore": "screenshots/test_login_with_valid_credentials_heals_stale_locators__password_field__1786708502533__before.png",
+          "screenshotAfter": "screenshots/test_login_with_valid_credentials_heals_stale_locators__password_field__1786708502533__after.png",
+          "timestamp": "2026-08-14T11:55:02.681153+00:00"
         },
         {
           "locatorName": "login_button",
@@ -73,9 +73,9 @@
           "healedSelector": "button:has-text(\"Login\")",
           "confidence": 0.55,
           "candidatesConsidered": 1,
-          "screenshotBefore": "screenshots/test_login_with_valid_credentials_heals_stale_locators__login_button__1786706907814__before.png",
-          "screenshotAfter": "screenshots/test_login_with_valid_credentials_heals_stale_locators__login_button__1786706907814__after.png",
-          "timestamp": "2026-08-14T11:28:27.941034+00:00"
+          "screenshotBefore": "screenshots/test_login_with_valid_credentials_heals_stale_locators__login_button__1786708504196__before.png",
+          "screenshotAfter": "screenshots/test_login_with_valid_credentials_heals_stale_locators__login_button__1786708504196__after.png",
+          "timestamp": "2026-08-14T11:55:04.324362+00:00"
         },
         {
           "locatorName": "flash_success_message",
@@ -85,9 +85,9 @@
           "healedSelector": "#flash",
           "confidence": 0.4903,
           "candidatesConsidered": 9,
-          "screenshotBefore": "screenshots/test_login_with_valid_credentials_heals_stale_locators__flash_success_message__1786706910041__before.png",
-          "screenshotAfter": "screenshots/test_login_with_valid_credentials_heals_stale_locators__flash_success_message__1786706910041__after.png",
-          "timestamp": "2026-08-14T11:28:30.178082+00:00"
+          "screenshotBefore": "screenshots/test_login_with_valid_credentials_heals_stale_locators__flash_success_message__1786708506434__before.png",
+          "screenshotAfter": "screenshots/test_login_with_valid_credentials_heals_stale_locators__flash_success_message__1786708506434__after.png",
+          "timestamp": "2026-08-14T11:55:06.557976+00:00"
         }
       ]
     },
@@ -103,9 +103,9 @@
           "healedSelector": "#username",
           "confidence": 0.5,
           "candidatesConsidered": 2,
-          "screenshotBefore": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__username_field__1786706915741__before.png",
-          "screenshotAfter": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__username_field__1786706915741__after.png",
-          "timestamp": "2026-08-14T11:28:35.896471+00:00"
+          "screenshotBefore": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__username_field__1786708513364__before.png",
+          "screenshotAfter": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__username_field__1786708513364__after.png",
+          "timestamp": "2026-08-14T11:55:13.492069+00:00"
         },
         {
           "locatorName": "password_field",
@@ -115,9 +115,9 @@
           "healedSelector": "#password",
           "confidence": 0.5,
           "candidatesConsidered": 2,
-          "screenshotBefore": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__password_field__1786706917417__before.png",
-          "screenshotAfter": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__password_field__1786706917417__after.png",
-          "timestamp": "2026-08-14T11:28:37.539192+00:00"
+          "screenshotBefore": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__password_field__1786708515011__before.png",
+          "screenshotAfter": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__password_field__1786708515011__after.png",
+          "timestamp": "2026-08-14T11:55:15.159198+00:00"
         },
         {
           "locatorName": "login_button",
@@ -127,9 +127,9 @@
           "healedSelector": "button:has-text(\"Login\")",
           "confidence": 0.55,
           "candidatesConsidered": 1,
-          "screenshotBefore": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__login_button__1786706919054__before.png",
-          "screenshotAfter": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__login_button__1786706919054__after.png",
-          "timestamp": "2026-08-14T11:28:39.173045+00:00"
+          "screenshotBefore": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__login_button__1786708516668__before.png",
+          "screenshotAfter": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__login_button__1786708516668__after.png",
+          "timestamp": "2026-08-14T11:55:16.792385+00:00"
         },
         {
           "locatorName": "flash_error_message",
@@ -139,9 +139,9 @@
           "healedSelector": "#flash",
           "confidence": 0.4885,
           "candidatesConsidered": 13,
-          "screenshotBefore": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__flash_error_message__1786706921281__before.png",
-          "screenshotAfter": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__flash_error_message__1786706921281__after.png",
-          "timestamp": "2026-08-14T11:28:41.430199+00:00"
+          "screenshotBefore": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__flash_error_message__1786708518894__before.png",
+          "screenshotAfter": "screenshots/test_login_with_invalid_password_shows_healed_error_flash__flash_error_message__1786708518894__after.png",
+          "timestamp": "2026-08-14T11:55:19.025191+00:00"
         }
       ]
     },
@@ -157,9 +157,9 @@
           "healedSelector": null,
           "confidence": 0.1492,
           "candidatesConsidered": 1,
-          "screenshotBefore": "screenshots/test_healing_reports_unresolved_when_no_real_match_exists__logout_button_before_login__1786706926872__before.png",
+          "screenshotBefore": "screenshots/test_healing_reports_unresolved_when_no_real_match_exists__logout_button_before_login__1786708525004__before.png",
           "screenshotAfter": null,
-          "timestamp": "2026-08-14T11:28:46.924776+00:00"
+          "timestamp": "2026-08-14T11:55:25.086436+00:00"
         }
       ]
     }
