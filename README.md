@@ -1,5 +1,7 @@
 # Self-Healing Playwright Framework (Python)
 
+[![CI](https://github.com/harshavardhannaidudasari/hybrid-selfheal-python/actions/workflows/ci.yml/badge.svg)](https://github.com/harshavardhannaidudasari/hybrid-selfheal-python/actions/workflows/ci.yml)
+
 A Playwright + pytest framework where every locator is wrapped in a
 **self-healing engine**: if a locator's primary selector doesn't resolve
 (renamed id, refactored markup, whatever), the engine scans the live page,
